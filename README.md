@@ -1,11 +1,11 @@
 # Accessing from SIGCSE
-### Automated Support for Flexible Extensions
+## Automated Support for Flexible Extensions
 *Poster Link*
 Jordan Schwartz, Madison Bohannan, Jacob Yim, Yuerou Tang, Dana Benedicto, Charisse Liu, Armando Fox, Lisa Yan, and Narges Norouzi. 2024.
 Automated Support for Flexible Extensions. In Proceedings of the 55th ACM Technical Symposium on Computer Science Education V. 2 (SIGCSE 2024), March 20–23, 2024, Portland, OR, USA. ACM, New York, NY, USA, 2 pages.
 https://doi.org/10.1145/3626253.3635628
 
-### Supporting Mastery Learning with Flexible Extensions
+## Supporting Mastery Learning with Flexible Extensions
 *Poster Link*
 Yuerou Tang, Jacob Yim, Jordan Schwartz, Madison Bohannan, Dana Benedicto, Charisse Liu, Armando Fox, Lisa Yan, and Narges Norouzi. 2024.
 Supporting Mastery Learning with Flexible Extensions. In Proceedings of the 55th ACM Technical Symposium on Computer Science Education V. 2 (SIGCSE 2024), March 20–23, 2024, Portland, OR, USA. ACM, New York, NY, USA,
@@ -32,7 +32,7 @@ This README is useful to see how the pipeline works for students and staff. See 
 
 # Background
 
-#### Traditional Flow
+## Traditional Flow
 
 Traditionally, courses deal with two types of extensions –
 
@@ -46,7 +46,7 @@ Courses traditionally collect extension requests through Google Forms (e.g. ones
 - Either (a) update the student's requested extensions in a central spreadsheet, or (b) update the student's requested extension on Gradescope/OKPY/PrairieLearn.
 - Send an email to the student containing an "Approved" message, with a new due date.
 
-#### Challenges
+## Challenges
 
 The traditional flow results in several challenges, including:
 
