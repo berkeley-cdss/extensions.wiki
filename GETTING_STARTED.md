@@ -2,11 +2,11 @@
 
 If you have questions, check out the [FAQ](https://github.com/berkeley-cdss/extensions/blob/master/FAQ.md) or ask in the `#161-extensions` channel on EECS Crossroads.
 
-It takes ~15 minutes to onboard your class onto this tool, and that time pays off as soon as your first extension requests start rolling in :)
+It takes ~30 minutes to onboard your class onto this tool, and that time pays off as soon as your first extension requests start rolling in :)
 
-### Part 1: Configuring Slack
+## Part 1: Configuring Slack
 
-_Estimated Time: 5 minutes_
+_Estimated Time: 10 minutes_
 
 You'll need to be a Slack admin in your workspace to follow these steps.
 
@@ -17,20 +17,22 @@ You'll need to be a Slack admin in your workspace to follow these steps.
    - Click "Incoming Webhooks" in the sidebar, scroll down, and create a new web hook.
    - Note the URL. We'll need it later.
 
-### Part 2: Configuring Google Forms/Sheets
+## Part 2: Configuring Google Forms/Sheets
 
-_Estimated Time: 10 minutes_
+_Estimated Time: 20 minutes_
 
 **Cloning the Form and Sheet**
 
 1. Make a copy of [this spreadsheet](https://docs.google.com/spreadsheets/d/17u8VkAefOeiaW8ryMlC8kid8_HOhu3jN-VhXdYtU75s/edit?usp=sharing). Make sure to rename appropriately e.g. "DATA 8 FA24 Extensions Backend"
 2. Delete the “Form Responses” sheet within the spreadsheet.
+   - _Be sure to unlink the Google Form before deleting the "Form Responses" sheet_ 
 3. Share the spreadsheet with [extensions-sandbox@appspot.gserviceaccount.com](mailto:extensions-sandbox@appspot.gserviceaccount.com). This allows our hosted cloud function to read/write to your sheet. (If you're self-hosting, this should be your service account email.)
 4. Make a copy of [this form](https://docs.google.com/forms/d/11_ilehVDnTOpIDasEhKMP_Ljfni5JOdQcbioHVrs0_E/edit). Make sure to rename it. Close the form template, so you don't accidentally edit it.
 5. On the form, in the "Responses" tab, configure the form responses to be written to the Extensions Backend spreadsheet.
    - This should create a new tab within the Extensions Backend sheet.
    - Rename the tab to “Form Responses”.
 6. **Set the header of the next empty column of the Form Responses sheet to "Rerun"**. (This will be column N if you do not add or delete questions from the form.) Then, select all of the rows of that column, and insert a checkbox using "Insert" => "Checkbox".
+   - Simply clicking on the column to select all rows _will not work_, be sure to manually select all rows in order to be able to insert the checkboxes.
 
 **Configuring Apps Script**
 
@@ -56,7 +58,7 @@ If you'd like to add student emails (and optionally DSP status), feel free to. T
    - Choose a unique assignment ID
    - Set a due date in YYYY-MM-DD format
    - Set the partner status (either "Yes" or "No")
-   - Add a link to the Gradescope assignment if it has been created and you would like to use Flextensions to automatically input extensions to Gradescope. See Part 3 for more information.
+   - (See Part 3 for more information) Add a link to the Gradescope assignment if it has been created and you would like to use Flextensions to automatically input extensions to Gradescope. 
      
 10. Ensure the following on the **Spreadsheet/Roster** tab:
 
@@ -80,7 +82,7 @@ If you'd like to add student emails (and optionally DSP status), feel free to. T
    - Update row 14 with a link for the spreadsheet you're currently editing.
    - The remaining rows are if you'd like to integrate with Gradescope (see the next part).
 
-### Part 3: Configuring Gradescope (Optional)
+## Part 3: Configuring Gradescope (Optional)
 
 *Estimated Time: 5 minutes*
 
