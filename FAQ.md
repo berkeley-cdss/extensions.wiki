@@ -2,7 +2,11 @@
 
 ## Different Google Form Questions
 <details>
-<summary> I want to ask a different set of questions on the Google form </summary>
+<summary> 
+
+## I want to ask a different set of questions on the Google form 
+
+</summary>
 
 <p> 
 
