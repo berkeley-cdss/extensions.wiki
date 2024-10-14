@@ -1,10 +1,8 @@
-# Getting Started
-
-If you have questions, check out the [FAQ](https://github.com/berkeley-cdss/extensions/blob/master/FAQ.md) or ask in the `#161-extensions` channel on EECS Crossroads.
+If you have questions, check out the [FAQ](https://github.com/berkeley-cdss/extensions/blob/master/FAQ.md) or ask in the `#161-extensions` slack channel on EECS Crossroads.
 
 It takes ~30 minutes to onboard your class onto this tool, and that time pays off as soon as your first extension requests start rolling in :)
 
-## Part 1: Configuring Slack
+# Part 1: Configuring Slack
 
 _Estimated Time: 10 minutes_
 
@@ -17,7 +15,7 @@ You'll need to be a Slack admin in your workspace to follow these steps.
    - Click "Incoming Webhooks" in the sidebar, scroll down, and create a new web hook.
    - Note the URL. We'll need it later.
 
-## Part 2: Configuring Google Forms/Sheets
+# Part 2: Configuring Google Forms/Sheets
 
 _Estimated Time: 20 minutes_
 
@@ -82,7 +80,7 @@ If you'd like to add student emails (and optionally DSP status), feel free to. T
    - Update row 14 with a link for the spreadsheet you're currently editing.
    - The remaining rows are if you'd like to integrate with Gradescope (see the next part).
 
-## Part 3: Configuring Gradescope (Optional)
+# Part 3: Configuring Gradescope (Optional)
 
 *Estimated Time: 5 minutes*
 

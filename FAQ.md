@@ -5,13 +5,13 @@ This page will list out quick responses, common bugs and their fixes, as well as
 
 # FAQs
 ## While getting started
-* [I want to ask a different set of questions on the Google form](#form-questions)
+* [I want to ask a different set of questions on the Google form](#i-want-to-ask-a-different-set-of-questions-on-the-google-form)
 * [Do I need to ask if students are enrolled in DSP?](#do-i-need-to-ask-if-students-are-enrolled-in-dsp)
 * [I want to modify the email sent to students](#modify-email)
 * [Are there any additional guides or other documentation I can look at?](#add-doc)
 * [Do I need to add all students to the roster at the beginning of the semester?](#roster)
 * [What if I want to change an assignment deadline after extension requests have already come in?](#change-deadline)
-## After walking through [GETTING_STARTED.md](https://github.com/cs161-staff/extensions/blob/master/GETTING_STARTED.md)
+## After walking through [GETTING_STARTED.md](https://github.com/berkeley-cdss/extensions/wiki/GETTING-STARTED)
 * [I want to add custom comments without copy-pasting](#custom-comments)
 * [The Form Responses tab is filling, but the Roster tab is not](#the-form-responses-tab-is-filling-but-the-roster-tab-is-not)
 * [I want to change the name of the slack channel](#i-want-to-change-the-name-of-the-slack-channel)
