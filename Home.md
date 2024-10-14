@@ -5,7 +5,7 @@ This wiki serves as the central hub for configuring, understanding and managing 
 ## Key Documentation
 
 ### [FAQ.md](https://github.com/berkeley-cdss/extensions/wiki/FAQ)
-The **FAQ.md** provides answers to common questions related to setting up, using, and troubleshooting the Flextensions tool. It covers topics such as modifying Google Forms, managing the roster, and handling errors related to DSP (Disabled Students Program).
+The **FAQ.md** provides answers to common questions related to setting up, using, and troubleshooting the Flextensions tool. It covers topics such as modifying Google Forms, managing the roster, and handling errors.
 
 ### [GETTING-STARTED.md](https://github.com/berkeley-cdss/extensions/wiki/GETTING-STARTED)
 The **GETTING-STARTED.md** is your guide for setting up the Extensions tool from scratch. It walks you through the initial setup, including linking Google Forms and Sheets, configuring environment variables, and ensuring the tool functions correctly in your teaching environment.

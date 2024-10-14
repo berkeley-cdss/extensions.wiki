@@ -1,11 +1,7 @@
 # While getting started
 
 <details>
-<summary> 
-
-## I want to ask a different set of questions on the Google form 
-
-</summary>
+<summary>  I want to ask a different set of questions on the Google form </summary>
 
 <p> 
 
@@ -19,8 +15,13 @@
 </p>
 </details>
 
-* [I want to ask a different set of questions on the Google form](#i-want-to-ask-a-different-set-of-questions-on-the-google-form)
-* [Do I need to ask if students are enrolled in DSP?](#do-i-need-to-ask-if-students-are-enrolled-in-dsp)
+<details>
+<summary> Do I need to ask if students are enrolled in DSP? </summary>
+
+>The scripts require the `is_dsp` key to in the **Spreadsheet/Form Questions** tab to work. The recommended way to retain this key is to keep the DSP status question in the Google form and using [form logic](https://support.google.com/appsheet/answer/10107390?hl=en#:~:text=Conditional%20branching%20in%20Google%20Forms&text=This%20is%20helpful%20to%20remember,navigation%20paths%20for%20each%20option.) to place this question in a section of the form that students will never reach.
+
+</details>
+
 * [I want to modify the email sent to students](#i-want-to-modify-the-email-sent-to-students)
 * [Are there any additional guides or other documentation I can look at?](#add-doc)
 * [Do I need to add all students to the roster at the beginning of the semester?](#roster)
@@ -37,7 +38,7 @@
 * ["SyntaxError: Unexpected token 'u', 'upstream r' ... is not valid JSON" on Google Sheet](#sheet-syntax-error)
 
 ## Do I need to ask if students are enrolled in DSP?
->The scripts require the `is_dsp` key to in the **Spreadsheet/Form Questions** tab to work. The recommended way to retain this key is to keep the DSP status question in the Google form and using [form logic](https://support.google.com/appsheet/answer/10107390?hl=en#:~:text=Conditional%20branching%20in%20Google%20Forms&text=This%20is%20helpful%20to%20remember,navigation%20paths%20for%20each%20option.) to place this question in a section of the form that students will never reach.
+
 
 <div id="modify-email"></div>
 
