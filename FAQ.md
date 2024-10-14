@@ -22,10 +22,37 @@
 
 </details>
 
-* [I want to modify the email sent to students](#i-want-to-modify-the-email-sent-to-students)
-* [Are there any additional guides or other documentation I can look at?](#add-doc)
-* [Do I need to add all students to the roster at the beginning of the semester?](#roster)
-* [What if I want to change an assignment deadline after extension requests have already come in?](#change-deadline)
+
+<details>
+<summary> I want to modify the email sent to students </summary>
+
+>You can use the built in method of the email column comments! Check out [an example here.](https://docs.google.com/spreadsheets/d/17-NKHpKrdW-1t1SoxMXHBvfF-Dery6lfefhPUW62WQM/view?gid=268822298#gid=268822298)
+
+>Feel free to [fork](https://docs.github.com/en/get-started/quickstart/fork-a-repo) this repo to create your own email template!
+</details>
+
+<details>
+<summary> Are there any additional guides or other documentation I can look at? </summary>
+
+>Yes. Please note that these are not complete guides or documentation. Also note that these may contain links to CS 161's extension version.
+>[Jordan's Fa23 tips and tricks](https://docs.google.com/document/d/1_BOKVyhKW8_-tmgtV5qpVAi33aKYKpKd1WmnPCzsYOg/edit?usp=sharing)
+>[Data 100 Documentation](https://docs.google.com/document/d/1fL-y164X4peC08uva3G9q06VzDQE9fVqAu9m5ipIScI/edit?usp=sharing)
+</details>
+
+<details>
+<summary> Do I need to add all students to the roster at the beginning of the semester? </summary>
+
+>No, you don't! This tool adds students to the roster on-demand (e.g. when they submit an extension request). The Google Form collects UC Berkeley emails by default, which is a robust method for identifying students and matching them to an internal CalCentral/grading roster at the end of the semester. That said, it may be useful to pre-populate rows for all students with DSP accomodations, so you have a record of who's approved for accomodations when processing extension requests.
+</details>
+
+<details>
+<summary> What if I want to change an assignment deadline after extension requests have already come in? </summary>
+
+>You can handle this in any way that you'd like! Two common approaches –
+> 1. Clear out previously-assigned extension requests, and email all students who had requested an extension to re-submit an extension if they need more days past the extended deadline. To clear out existing requests, just clear the assignment column on the **Roster.**
+> 2. Apply all current extension requests to the new deadline. For this, update the deadline in the **Assignments** tab, filter the **Roster** to all students with an extension request for the assignment, and add all rows to the email queue; then, dispatch emails. All students who requested an extension will receive a new email with an extended deadline that's adjusted to the new deadline.
+</details>
+
 # After walking through [GETTING_STARTED.md](https://github.com/berkeley-cdss/extensions/wiki/GETTING-STARTED)
 * [I want to add custom comments without copy-pasting](#custom-comments)
 * [The Form Responses tab is filling, but the Roster tab is not](#the-form-responses-tab-is-filling-but-the-roster-tab-is-not)
@@ -37,37 +64,7 @@
 * ["\[https://www.gradescope.com/courses/<...> \] \[2\] failed to extend assignment in Gradescope: internal Gradescope error occurred (An error occurred in a request to Gradescope servers. Details: Status Code: 401 Error: could not load assignment <...>"](#gradescopeerr)
 * ["SyntaxError: Unexpected token 'u', 'upstream r' ... is not valid JSON" on Google Sheet](#sheet-syntax-error)
 
-## Do I need to ask if students are enrolled in DSP?
 
-
-<div id="modify-email"></div>
-
-## I want to modify the email sent to students.
->You can use the built in method of the email column comments! Check out [an example here.](https://docs.google.com/spreadsheets/d/17-NKHpKrdW-1t1SoxMXHBvfF-Dery6lfefhPUW62WQM/view?gid=268822298#gid=268822298)
-
->Feel free to [fork](https://docs.github.com/en/get-started/quickstart/fork-a-repo) this repo to create your own email template!
-
-<div id="add-doc"></div>
-
-## Are there any additional guides or other documentation I can look at?
->Yes. Please note that these are not complete guides or documentation. Also note that these may contain links to CS 161's extension version.
->[Jordan's Fa23 tips and tricks](https://docs.google.com/document/d/1_BOKVyhKW8_-tmgtV5qpVAi33aKYKpKd1WmnPCzsYOg/edit?usp=sharing)
->[Data 100 Documentation](https://docs.google.com/document/d/1fL-y164X4peC08uva3G9q06VzDQE9fVqAu9m5ipIScI/edit?usp=sharing)
-
-<div id="roster"></div>
-
-## Do I need to add all students to the roster at the beginning of the semester?
-
->No, you don't! This tool adds students to the roster on-demand (e.g. when they submit an extension request). The Google Form collects UC Berkeley emails by default, which is a robust method for identifying students and matching them to an internal CalCentral/grading roster at the end of the semester. That said, it may be useful to pre-populate rows for all students with DSP accomodations, so you have a record of who's approved for accomodations when processing extension requests.
-
-<div id="change-deadline"></div>
-
-## What if I want to change an assignment deadline after extension requests have already come in?
->You can handle this in any way that you'd like! Two common approaches –
-> 1. Clear out previously-assigned extension requests, and email all students who had requested an extension to re-submit an extension if they need more days past the extended deadline. To clear out existing requests, just clear the assignment column on the **Roster.**
-> 2. Apply all current extension requests to the new deadline. For this, update the deadline in the **Assignments** tab, filter the **Roster** to all students with an extension request for the assignment, and add all rows to the email queue; then, dispatch emails. All students who requested an extension will receive a new email with an extended deadline that's adjusted to the new deadline.
-
-<div id="custom-comments"></div>
 
 ## I want to add custom comments without copy-pasting.
 >You can take advantage of google sheets to do this! On a separate tab, type out any comments you want to be able to toggle off and on for any given email. 
@@ -78,7 +75,6 @@
 
 >To include the comment, toggle on the check box. If the checkbox is unchecked, the formula above will include an empty string instead of the comment.
 
-<div id="snr"></div>
 
 ## The Form Responses tab is filling, but the Roster tab is not.
 >Likely, you forgot to share the Google sheet with the Google api: `extensions-sandbox@appspot.gserviceaccount.com` (Part 2, step 3 of Getting Started)
@@ -88,7 +84,6 @@
 ## I want to change the name of the Slack channel.
 >No problem! Changing the name of the Slack channel where the webhook points will not affect it. You should be able to do this with no consequences.
 
-<div id="slack-tag"></div>
 
 ## People are not being correctly tagged in the Slack channel.
 >Slack User IDs are workspace specific, so make sure you're copying Slack User IDs from the Slack workspace with the channel linked to your Slack webhook.
@@ -103,12 +98,10 @@
 >    1. whenever a student responds themselves as yes to the dsp question, check in AIM, and then update the dsp column to reflect their response
 >1. the dsp question is visible to students and their response is “No”. this will not appear in the response from extension bot
 
-<div id="cs162"></div>
 
 ## "Error: ('An error occurred while sending an email:', Exception(... Insufficient system storage', 'cs162ta@cs162.eecs.berkeley.edu'))"
 >This is an error with the mailing server we use to send emails, hosted by CS 162 at UC Berkeley. Please contact them! You can either ping in #161-extensions in EECS Crossroads or, as of Fa23, contact Wilson Nguyen.
 
-<div id="gradescopeerr"></div>
 
 ## "[https://www.gradescope.com/courses/<...> \] \[2\] failed to extend assignment in Gradescope: internal Gradescope error occurred (An error occurred in a request to Gradescope servers. Details: Status Code: 401 Error: could not load assignment <...>)"
 >This means there is some error within Gradescope itself. It could be caused by your Gradescope environment variables being incorrect or not leading to an account with permissions to edit assignments
@@ -117,7 +110,5 @@
 
 >Ex: The environment variables are correct, but your spa gradescope account is a student in the gradescope (possible if someone resets all accounts on the gradescope course)
 
-
-<div id="sheet-syntax-error"></div>
 ### "SyntaxError: Unexpected token 'u', 'upstream r' ... is not valid JSON" on Google Sheet
 >This error typically arises when there are many emails in the queue. If you just continue to re-run the "Dispatch Emails" script all extension emails/Gradescope extensions will be processed eventually.
