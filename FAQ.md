@@ -1,4 +1,11 @@
 # While getting started
+
+<details>
+    <summary>## I want to ask a different set of questions on the Google form</summary>
+
+    >It is possible to edit the Google form to skip some of the questions on the template form, ask the questions in a different way, or ask additional  questions. We recommend keeping all questions from the template form in your Google form because the following keys on the **Spreadsheet/Form Questions** tab are required for Flextensions to work: `timestamp`, `email`, `is_dsp`, `knows_assignments`, `assignments`, `days`, `reason`, `documentation`, `has_partner`, `partner_email`, and `game_plan`. To skip a question, place that question in a section of the form that students will never reach according to [form logic](https://support.google.com/appsheet/answer/10107390?hl=en#:~:text=Conditional%20branching%20in%20Google%20Forms&text=This%20is%20helpful%20to%20remember,navigation%20paths%20for%20each%20option.). Then, ensure that the question-key mapping on the **Spreadsheet/Form Questions** tab is still valid.
+</details>
+
 * [I want to ask a different set of questions on the Google form](#i-want-to-ask-a-different-set-of-questions-on-the-google-form)
 * [Do I need to ask if students are enrolled in DSP?](#do-i-need-to-ask-if-students-are-enrolled-in-dsp)
 * [I want to modify the email sent to students](#i-want-to-modify-the-email-sent-to-students)
