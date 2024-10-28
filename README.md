@@ -64,7 +64,7 @@ Students request an extension through a Google Form (see an example [here](https
 
 **If a student knows which assignments they want to request an extension on,** then they're prompted to select from a list of assignments, and provide a number of days for each extension. They can either enter a single number (which will apply to all assignments that they select), or enter comma-separated numbers (to allow them to request a different number of days for different assignments).
 
-![image-20220127093941023](README.assets/image-20220127093941023.png)
+![extension-days](README.assets/extension-days.png)
 
 **If a student is working with one or more partners**, then they're asked to enter their partners' emails and SIDs (comma-separated). Their partner(s) will be included in extensions for any assignments that they select which are marked by course staff as partner projects.
 
