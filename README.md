@@ -64,7 +64,7 @@ Students request an extension through a Google Form (see an example [here](https
 
 **If a student knows which assignments they want to request an extension on,** then they're prompted to select from a list of assignments, and provide a number of days for each extension. They can either enter a single number (which will apply to all assignments that they select), or enter comma-separated numbers (to allow them to request a different number of days for different assignments).
 
-![extension-days-round](README.assets/extension-days-round.png)
+![extension-days](README.assets/extensions-days.png)
 
 **If a student is working with one or more partners**, then they're asked to enter their partners' emails and SIDs (comma-separated). Their partner(s) will be included in extensions for any assignments that they select which are marked by course staff as partner projects.
 
@@ -72,10 +72,10 @@ Students request an extension through a Google Form (see an example [here](https
 
 **If a student is a DSP student with an accommodation for assignment extensions,** they can declare that on the form. (We recommend that all students who fall under this category receive auto-approvals for extension requests fewer than 7 days.)
 
-**When a student's request has been approved (either manually or automatically),** students receive a templated email with their updated assignment deadlines. ![image-20220127094604714](README.assets/image-20220127094604714.png)
+**When a student's request has been approved (either manually or automatically),** students receive a templated email with their updated assignment deadlines. ![email-extension](README.assets/email-extension.png)
 
 **If a class has enabled Gradescope extensions,** students will see extensions reflected in Gradescope automatically after they recieve the email with their updated deadlines, as seen below. This works for one or multiple Gradescope assignments per in-class assignment (so if you have one assignment for code and one for a written PDF, then you can paste both assignment URL's into the `Assignments` tab of the master spreadsheet, and the tool will create extensions on both Gradescope assignments).
-![image-20220207124800646](README.assets/image-20220207124800646.png)
+![gradescope](README.assets/gradescope.png)
 
 ...and that's it for students!
 
