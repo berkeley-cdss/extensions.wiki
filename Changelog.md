@@ -32,7 +32,7 @@ Note: for the latest "state" of the template spreadsheet, see [here](https://doc
 
 - **[update]** Student names are no longer used in sending emails (we start emails with "Hi," instead of "Hi [name],"). We recieved feedback that many students' official names aren't the names that they go by, so we migrated to a more general email greeting. This effectively makes the `name` column on the `Roster` optional.
 
-### 2022-01-29
+# 2022-01-29
 
 - **[feature]** If a `last_updated` column is present on the `Roster` sheet, this tool will write the current timestamp to that column for row that it modifies in extension processing. This is useful when processing extensions manually (just sort by the `last_updated` column). Feel free to add this column to the `Roster`, and the tool will automatically detect it and start using it.
 - **[feature]** Retroactive extensions (extensions requested after an assignment is due) are now flagged for human review.
