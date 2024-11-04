@@ -4,6 +4,9 @@ This wiki serves as the central hub for configuring, understanding and managing 
 
 ## Key Documentation
 
+### [CHANGELOG.md](https://github.com/berkeley-cdss/extensions/wiki/Changelog)
+The **CHANGELOG.md** provides a detailed record of changes made to the Flextensions tool over time. It includes new features, bug fixes, updates, and offers insight into the evolution of the tool and the impact on user experience. Stay tuned for new updates!
+
 ### [FAQ.md](https://github.com/berkeley-cdss/extensions/wiki/FAQ)
 The **FAQ.md** provides answers to common questions related to setting up, using, and troubleshooting the Flextensions tool. It covers topics such as modifying Google Forms, managing the roster, and handling errors.
 
