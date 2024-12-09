@@ -2,6 +2,8 @@
 
 This wiki serves as the central hub for configuring, understanding and managing the Flextensions tool for your course. The Flextensions project provides tools for handling student extensions in an automated and streamlined manner, integrating with platforms like Google Forms, Google Sheets, and Slack Webhooks to help course staff manage extension requests efficiently.
 
+Students/staff for classes that use this tool may have their data collected for research purposes. Anonymized information and feedback may be used to improve course learning experiences and/or future versions of this tool.  No identifying information will be used during analysis and this will have no impact on your grade. The PI for this study is Professor Yan and the Protocol ID is 2024-11-18024. Please contact us if you have any questions.
+
 ## Key Documentation
 
 ### [CHANGELOG.md](https://github.com/berkeley-cdss/extensions/wiki/Changelog)
