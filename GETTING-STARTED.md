@@ -4,7 +4,7 @@ The steps to implementing the extensions tool for your course largely consists o
 3. **Configuring Gradescope (Optional)** - Additional configuration to the Google Sheets allowing extensions to be reflected on the corresponding Gradescope assignments
 
 >[!TIP]
->If you have questions, check out the [FAQ](https://github.com/berkeley-cdss/extensions/blob/master/FAQ.md) or ask in the `#161-extensions` slack channel on EECS Crossroads.
+>If you have questions, check out the [FAQ](https://github.com/berkeley-cdss/extensions/blob/master/FAQ.md) or ask in either in the `#software-extensions` or `#software-support` slack channel on EECS Crossroads.
 
 It takes ~30 minutes to onboard your class onto this tool, and that time pays off as soon as your first extension requests start rolling in :)
 
