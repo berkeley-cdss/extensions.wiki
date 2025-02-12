@@ -91,7 +91,7 @@ When an extension request comes in, staff first receive a Slack message in a pri
 
 **<u>If an extension request falls into an auto-approval category,</u>** the message contains a summary of the student's request, as well as a list all of their granted extensions.
 
-![image-20220127095857467](README.assets/image-20220127095857467.png)
+![image-20220127095857467](README.assets/auto-approve.png)
 
 When an extension is automatically approved, staff don't need to do anything! 
 
@@ -99,7 +99,7 @@ When an extension is automatically approved, staff don't need to do anything!
 
 <u>**If an extension request requires manual approval**,</u> the message contains a reason why the request couldn't be auto-approved.
 
-![image-20220127103436782](README.assets/image-20220127103436782.png)
+![image-20220127103436782](README.assets/review.png)
 
 When an extension requires manual approval, staff should read the reason for the extension, and discuss the request (if needed) in the Slack thread, escalating the case to other staff (e.g. instructors) if necessary.
 
@@ -109,7 +109,7 @@ If the extension warrants an approval, staff should:
 2. Set the **email_status** column on the **Roster** to **"In Queue"**.
 3. Use the **Actions => Dispatch Emails** menu item to send emails to all students in the queue. This will send emails out to the students in the queue, removing them from the queue as emails are sent, and send an update to Slack when all emails have been sent.
 
-![image-20220127110457234](README.assets/image-20220127110457234.png)
+![image-20220127110457234](README.assets/email-queue.png)
 
 If the extension does not warrant an approval (or staff need more information), staff should:
 
@@ -121,8 +121,6 @@ If the extension does not warrant an approval (or staff need more information), 
 
 **<u>If an extension request contains malformed data or any other error occurred,</u>** the message contains a description of the error, along with the entire form response.
 
-![image-20220127100144172](README.assets/image-20220127100144172.png)
-
 When an error occurs, staff should:
 
 1. Correct the error on the **Form Responses** sheet (or, if it was an internal error due to other data misconfiguration - e.g. missing assignments - correct the configuration).
@@ -133,7 +131,7 @@ When an error occurs, staff should:
 
 **<u>If a student requests a student meeting,</u>** the message contains a description of the student's request.
 
-![image-20220127110739789](README.assets/image-20220127110739789.png)
+![image-20220127110739789](README.assets/meeting.png)
 
 If, during a student meeting (or through some other channel, like an Ed post), staff would like to grant a student an extension on an assignment, staff should enter the number of days to extend the assignment by directly onto the student record on the **Roster**, and add the student record in the queue for outbound emails. This is a natural "form bypass" case, where a form submission isn't required to grant a student an extension, but these specially-granted extensions are still tracked alongside the rest of the student's extension requests.
 
