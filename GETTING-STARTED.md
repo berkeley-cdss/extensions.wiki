@@ -21,7 +21,7 @@ You'll need to be a Slack admin in your workspace to follow these steps.
 2. [Create a Slack webhook](https://api.slack.com/messaging/webhooks), and point it towards your newly created channel. Feel free to skip past all of the reading and follow these steps:
    - Click "Create your Slack App".
    - Select "From scratch" and enter a name. We named ours "ExtensionBot". Select your workspace.
-   - Click "Incoming Webhooks" in the sidebar, scroll down, and create a new web hook.
+   - Click "Incoming Webhooks" in the sidebar, activate incoming webhooks, scroll down, and create a new web hook.
    - Note the URL. We'll need it later.
 
 </details>
