@@ -95,7 +95,7 @@ If you'd like to edit any of the Google form question descriptions, feel free to
 Finally, configure **Spreadsheet/Environment Variables** as desired.
    - Rows 2 through 6 pertain to emails. The `EMAIL_FROM` field can be any email, but it should be formatted as "Sender Name <some-email@berkeley.edu>".
    - Row 7 is where you should paste your `SLACK_ENDPOINT` .
-   - The `SLACK_ENDPOINT_DEBUG` webhook (row 8) is an optional configuration variable: it pipes all debug logs to a CS 161 internal Slack channel. Feel free to delete this row after your system is up and running!
+   - The `SLACK_ENDPOINT` webhook (row 8) pipes all debug logs to your #extension-bot Slack channel.
    - Rows 9 through 12 should be adjusted according to your preferences for auto approval.
    - If you want anyone tagged on Slack when extension requests come in, add their Slack ID(s) to row 13.
    - Update row 14 with a link for the spreadsheet you're currently editing.
