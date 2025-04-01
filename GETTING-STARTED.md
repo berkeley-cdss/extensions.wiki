@@ -10,7 +10,9 @@ It takes ~30 minutes to onboard your class onto this tool, and that time pays of
 
 Feel free to follow along the video walkthrough made by Edwin
 
-<iframe width="560" height="315" src="https://www.youtube.com/embed/LjqirY4ojKo" frameborder="0" allowfullscreen></iframe>
+[Walkthrough Part 1](https://youtu.be/LjqirY4ojKo)
+
+[Walkthrough Part 2](https://youtu.be/WzKk2hUBRT4)
 
 
 ### Part 1: Configuring Slack
