@@ -8,7 +8,7 @@ The steps to implementing the extensions tool for your course largely consists o
 
 It takes ~30 minutes to onboard your class onto this tool, and that time pays off as soon as your first extension requests start rolling in :)
 
-Feel free to follow along the video walkthrough made by Edwin
+Feel free to follow along the video walkthrough made by Edwin, or the instructions down below!
 
 [Walkthrough Part 1](https://youtu.be/LjqirY4ojKo)
 
