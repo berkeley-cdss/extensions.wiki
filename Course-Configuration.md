@@ -5,7 +5,7 @@ This page describes the configuration ("environment variables") for the flextens
 | Config Name | Required? | Description | Default Value | Default Behavior
 |:------------|:---------:|:-------------:|:------------|:------------|
 | `COURSE_NAME` | ✅ | The course name shows up in the email send as name. | `PLEASE SET A COURSENAME` |
-| `EMAIL_REPLY_TO` | ✅ | The email's reply-to address. Student's reply email to auto-extension email will be sent here.  | `PLEASE CONTACT COURSE STAFF` |  |
+| `EMAIL_REPLY_TO` | ✅ | The email's reply-to address. Student's reply email to auto-extension email will be sent here.  | `PLEASE SET REPLY-TO EMAIL` |  |
 | `EMAIL_FROM` | ⬜️ | The email address to send extension email from, formatted as `Some Name <some_email@berkeley.edu>` (must be an `@berkeley.edu` email). | `[COURSE_NAME] <[COURSE_NAME]@berkeley.edu>` | 
 | `EMAIL_CC` | ⬜️ | Zero or more comma-separated emails to be CC'd. | | |
 | `EMAIL_SIGNATURE` | ⬜️ | The email's signature | |
