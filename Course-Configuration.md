@@ -1,4 +1,4 @@
-This page describes the configuration ("environment variables") for the flextensions too.
+This page describes the configuration ("environment variables") for the flextensions tool.
 
 ## Coming Soon
 
