@@ -110,6 +110,19 @@ Finally, configure **Spreadsheet/Environment Variables** as desired.
 
 </details>
 
+<details><summary>Protecting Your Sheet from Accidental Edits</summary>
+
+Edit-protect everything that's not supposed to change to avoid mysterious errors later in the semester:
+- **Data** --> **Protect sheets and ranges**
+  - Use **Add a sheet or range** repeatedly
+  - For each protected thing, click **Set Permissions** --> **Show a warning when editing this range** --> **Done**
+  - Protect the range **Roster!A1:U1**
+  - Protect the sheet **Form Questions**
+  - Protect the sheet **Assignments**
+  - Protect the sheet **Environment Variables**
+
+</details>
+
 ### Part 3: Configuring Gradescope (Optional)
 
 *Estimated Time: 5 minutes*
