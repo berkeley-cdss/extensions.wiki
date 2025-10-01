@@ -1,7 +1,8 @@
+# Setting up extensions tooling
 The steps to implementing the extensions tool for your course largely consists of three parts:
 1. **Configuring Slack** - Creating a Slack webhook and receiving any notifications regarding new extensions
 2. **Configuring Google Forms/Sheets** - Creating copies of the provided Google Form and Sheets templates, and configuring them to receive and process any incoming extensions
-3. **Configuring Gradescope (Optional)** - Additional configuration to the Google Sheets allowing extensions to be reflected on the corresponding Gradescope assignments
+3. **Configuring Gradescope or Pensieve (Optional)** - Additional configuration to the Google Sheets allowing extensions to be reflected on the corresponding Gradescope and/or Pensieve assignments
 
 >[!TIP]
 >If you have questions, check out the [FAQ](https://github.com/berkeley-cdss/extensions/blob/master/FAQ.md) or ask in either in the `#software-extensions` or `#software-support` slack channel on EECS Crossroads.
@@ -15,7 +16,7 @@ Feel free to follow along the video walkthrough made by Edwin, or the instructio
 [Walkthrough Part 2](https://youtu.be/WzKk2hUBRT4)
 
 
-### Part 1: Configuring Slack
+## Part 1: Configuring Slack
 
 _Estimated Time: 10 minutes_
 
@@ -33,7 +34,7 @@ You'll need to be a Slack admin in your workspace to follow these steps.
 
 </details>
 
-### Part 2: Configuring Google Forms/Sheets
+## Part 2: Configuring Google Forms/Sheets
 
 _Estimated Time: 20 minutes_
 
@@ -100,13 +101,14 @@ If you'd like to edit any of the Google form question descriptions, feel free to
 <details><summary>Configuring Environment Variables</summary>
 
 Finally, configure **Spreadsheet/Environment Variables** as desired.
-   - Rows 2 through 6 pertain to emails. The `EMAIL_FROM` field can be any email, but it should be formatted as "Sender Name <some-email@berkeley.edu>".
-   - Row 7 is where you should paste your `SLACK_ENDPOINT` .
+   - Set the Course Name in row 2. Please format like "Data 000".
+   - Rows 3 through 7 pertain to emails. The `EMAIL_FROM` field can be any email, but it should be formatted as "Sender Name <some-email@berkeley.edu>".
+   - Row 8 is where you should paste your `SLACK_ENDPOINT` .
    - The `SLACK_ENDPOINT` webhook (row 8) pipes all debug logs to your #extension-bot Slack channel.
    - Rows 9 through 12 should be adjusted according to your preferences for auto approval.
    - If you want anyone tagged on Slack when extension requests come in, add their Slack ID(s) to row 13.
    - Update row 14 with a link for the spreadsheet you're currently editing.
-   - The remaining rows are if you'd like to integrate with Gradescope (see the next part).
+   - The remaining rows are if you'd like to integrate with Gradescope or Pensieve (see the next part).
 
 </details>
 
@@ -123,22 +125,26 @@ Edit-protect everything that's not supposed to change to avoid mysterious errors
 
 </details>
 
-### Part 3: Configuring Gradescope (Optional)
+## Part 3: Configuring Gradescope and/or Pensieve (Optional)
 
 *Estimated Time: 5 minutes*
 
-If you'd like your approved extensions to be reflected in Gradescope (using the assignment "extensions" feature), you'll need to configure a staff account.
+If you'd like your approved extensions to be reflected in Gradescope (using the assignment "extensions" feature), you'll need to configure a staff account. We recommend using a SPA so no individual's Gradescope credentials are exposed.
 
-<details><summary>Creating a Gradescope password</summary>
+<details><summary>Gradescope Set Up</summary>
 
-1. Add an alias of your SPA email address as an instructor to the current semester's Gradescope course.
-2. You will likely need to reset your Gradescope password for that account. Note this down.
+1. [Add an alias of your SPA email address as an instructor to the current semester's Gradescope course.](https://guides.gradescope.com/hc/en-us/articles/21926598776333-Adding-Students-and-Staff#h_01HGTS4J4MAYWHKVAXFYFZGT8F)
+2. You will likely need to [reset your Gradescope password](https://www.gradescope.com/reset_password) for that account. Note this down
+3. Paste the email/password combination in the `GRADESCOPE_EMAIL` and `GRADESCOPE_PASSWORD` environment variables. Also set cell B15 on **Spreadsheet/Environment Variables** to "Yes". 
+4. Add Gradescope assignment URL's to each assignment under the `gradescope` column of the "Assignments" sheet.  The link format should be like: https://www.gradescope.com/courses/COURSE_ID/assignments/ASSIGNMENT_ID/extensions. You can find the unique link for each assignment by clicking the "Extensions" tab on the left sidebar when you're viewing an assignment on Gradescope.
 
 </details>
 
-<details><summary>Configuring Spreadsheet for Gradescope</summary>
+<details><summary>Pensieve Set Up</summary>
 
-1. Paste the email/password combination in the `GRADESCOPE_EMAIL` and `GRADESCOPE_PASSWORD` environment variables. Also set cell B15 on **Spreadsheet/Environment Variables** to "Yes". 
-2. Add Gradescope assignment URL's to each assignment under the `gradescope` column of the "Assignments" sheet.  The link format should be like: https://www.gradescope.com/courses/COURSE_ID/assignments/ASSIGNMENT_ID/extensions. You can find the unique link for each assignment by clicking the "Extensions" tab on the left sidebar when you're viewing an assignment on Gradescope.
+1. Get access to the Pensieve API by contacting Pensieve. You should get a support contact when your class is onboarded. API access is tied to courses and you will need to have already logged into Pensieve at least once in order for them to add you to the API allowed list.
+2. Once you have API access, you can generate an API key. Log in to Pensieve, click your name in the left navigation bar. From there you should click "Generate API Key". Note down the key.
+3. Enable Pensieve extensions by setting cell B18 on **Spreadsheet/Environment Variables** to "Yes". Set `PENSIEVE_EMAIL` and `PENSIEVE_API_KEY` environment variables with the email used to generate the API key obtained in step 2 and the API key itself.
+4. Add Pensieve assignment URL's to each assignment under the `pensieve` column of the "Assignments" sheet. Both student and teacher links to an assignment URL which contains class_id and assignment_id are good for this.
 
 </details>
